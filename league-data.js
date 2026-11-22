@@ -1,6 +1,6 @@
 window.CRL_DATA={
 season:2026,
-audit:{cup:"Updated through Bristol — November 18, 2026",oreilly:"Updated through Rockingham — November 19, 2026 (one start position unverified)",trucks:"Updated through Watkins Glen — November 20, 2026"},
+audit:{cup:"Updated through Bristol — November 18, 2026",oreilly:"Updated through Rockingham — November 19, 2026",trucks:"Updated through Watkins Glen — November 20, 2026"},
 standings:{
 cup:[["TURNERXGA",284],["REDTOP1990",265],["TWIZTIDS89T",248],["CRL CHEVYMAN",244],["RDR SILVER",236],["TATERTOT8188",226],["BLUBAHKA",213],["GLIZDADDYSR",204],["KROB24R",186],["WOLFBLOOD704",175],["CRL PARTY",156],["SR71A",152],["BTMILES92",143],["COWBOYNATION024",132],["PURE BRAD54",112],["GHOSTTHERACE",88],["IMBLOODYCROWLEY",85],["CHASES GREEN",69]],
 oreilly:[["TURNERXGA",307],["TWIZTIDS89T",288],["BIGDADDYONEJR",280],["PURE BRAD54",279],["BLUBAHKA",223],["CRL CHEVYMAN",220],["GLIZDADDYSR",193],["TATERTOT8188",118],["KROB24R",116],["BTMILES92",115],["WOLFBLOOD704",57],["IMBLOODYCROWLEY",33],["SR71A",31]],
