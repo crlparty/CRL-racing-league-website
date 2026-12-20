@@ -1,6 +1,6 @@
 window.CRL_DATA={
 season:2026,
-audit:{cup:"Updated through Watkins Glen — December 16, 2026",oreilly:"Updated through Talladega — December 17, 2026",trucks:"Updated through Nashville — December 18, 2026"},
+audit:{cup:"Updated through Texas — December 16, 2026",oreilly:"Updated through Talladega — December 17, 2026",trucks:"Updated through Nashville — December 18, 2026"},
 standings:{
 cup:[["REDTOP1990",406],["TURNERXGA",351],["TWIZTIDS89T",344],["CRL CHEVYMAN",338],["RDR SILVER",294],["TATERTOT8188",294],["WOLFBLOOD704",260],["CRL PARTY",243],["GLIZDADDYSR",230],["COWBOYNATION024",223],["BLUBAHKA",213],["BTMILES92",203],["SR71A",187],["KROB24R",186],["GHOSTTHERACE",122],["PURE BRAD54",112],["IMBLOODYCROWLEY",85],["CHASES GREEN",69],["GLIZZY5132",34],["ZZIRZACHARY",29]],
 oreilly:[["TWIZTIDS89T",410],["PURE BRAD54",385],["TURNERXGA",362],["CRL CHEVYMAN",344],["BIGDADDYONEJR",313],["GLIZDADDYSR",227],["BLUBAHKA",223],["BTMILES92",210],["TATERTOT8188",118],["KROB24R",116],["GLIZZY5132",66],["WOLFBLOOD704",57],["IMBLOODYCROWLEY",33],["SR71A",31],["ZZIRZACHARY",31]],
